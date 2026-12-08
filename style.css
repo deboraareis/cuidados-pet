@@ -798,7 +798,7 @@ footer p {
 }
 
 .composicao-campanha {
-    max-width: 740px;
+    max-width: 680px;
     grid-template-columns: minmax(0, 1fr) 130px;
     gap: 25px;
     padding-top: 22px;
@@ -2505,7 +2505,7 @@ footer p {
 
 @media (min-width: 901px) {
     .composicao-servicos .cartoes {
-        grid-template-rows: 145px 100px 100px;
+        grid-template-rows: auto 100px 100px;
     }
 }/* Organização visual da campanha natalina */
 
@@ -2658,14 +2658,14 @@ footer p {
 @media (max-width: 700px) {
 
     .composicao-servicos .cartao-natal {
-        background-size: 100% 100%, 30% 100%;
+        background-size: 100% 100%, auto 100%;
         background-position: center, right center;
         padding: 16px 12px;
     }
 
     .composicao-servicos .conteudo-natal {
-        width: 68%;
-        padding-right: 8px;
+        width: 72%;
+        padding-right: 4px;
         box-sizing: border-box;
         text-align: center;
     }
@@ -2796,4 +2796,489 @@ footer p {
 html:has(#campanha-fim-ano[open]),
 body:has(#campanha-fim-ano[open]) {
     overflow: hidden;
+}/* Destaque do botão da campanha de lançamento */
+
+.composicao-servicos .conteudo-natal .link-natal {
+    display: inline-block;
+    background-color: #F5E2BD;
+    color: #394E32;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 6px;
+    text-align: center;
+    box-sizing: border-box;
+    max-width: 100%;
+}
+
+.composicao-servicos .cartao-natal:hover .link-natal {
+    background-color: #FFFFFF;
+}/* Banner da campanha de lançamento */
+
+.composicao-servicos .cartoes {
+    min-width: 0;
+}
+
+.cartao-campanha {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    border-radius: 20px;
+    overflow: hidden;
+    text-decoration: none;
+    box-shadow: 0 4px 0 #c58e6c;
+}
+
+.cartao-campanha img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* Adaptação para celulares */
+
+@media (max-width: 700px) {
+
+    .cartao-campanha {
+        border-radius: 16px;
+    }
+
+}.composicao-servicos .cartao-campanha {
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    padding: 0;
+    flex-shrink: 0;
+    background: none;
+}
+
+.composicao-servicos .cartao-campanha img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: inherit;
+}/* Dimensionamento da campanha de lançamento */
+
+@media (min-width: 901px) {
+
+    .composicao-servicos .cartao-natal {
+        padding: 0;
+        height: auto;
+        min-height: 0;
+    }
+
+    .composicao-servicos .cartao-natal img {
+        display: block;
+        width: 100%;
+        height: auto;
+        max-height: 220px;
+        object-fit: contain;
+        margin: 0 auto;
+    }
+
+}/* Equilíbrio visual da campanha de lançamento */
+
+.servicos .cartao-campanha {
+    display: block;
+    width: 100%;
+    max-width: 740px;
+    height: auto;
+    margin: 0 auto 40px;
+    padding: 0;
+    box-sizing: border-box;
+    border-radius: 22px;
+    overflow: hidden;
+    border: none;
+
+    box-shadow:
+        0 7px 0 #38532b,
+        0 18px 24px rgba(0, 0, 0, 0.30);
+
+    cursor: pointer;
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.servicos .cartao-campanha:hover,
+.servicos .cartao-campanha:focus-visible {
+    transform: translateY(-8px) scale(1.02);
+
+    box-shadow:
+        0 10px 0 #38532b,
+        0 25px 35px rgba(0, 0, 0, 0.35);
+}
+
+.servicos .cartao-campanha:active {
+    transform: translateY(5px);
+
+    box-shadow:
+        0 2px 0 #38532b,
+        0 5px 10px rgba(0, 0, 0, 0.25);
+}
+
+.cartao-campanha img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+@media (min-width: 901px) {
+    .composicao-servicos {
+        align-items: center;
+    }
+
+    .composicao-servicos .cartoes {
+        grid-template-rows: auto auto auto;
+        align-self: center;
+        gap: 18px;
+    }
+}
+
+@media (max-width: 700px) {
+    .servicos .cartao-campanha {
+        width: 100%;
+        margin-bottom: 24px;
+    }
+}.servicos .cartao-campanha:focus {
+    outline: none;
+}
+
+.servicos .cartao-campanha:focus-visible {
+    outline: 3px solid #527044;
+    outline-offset: 4px;
+}/* Alinhamento lateral do banner de lançamento */
+
+.campanha-destaque {
+    width: 100%;
+    max-width: 920px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.campanha-destaque .cartao-campanha {
+    width: 100%;
+    max-width: none;
+    box-sizing: border-box;
+}
+
+.campanha-destaque .cartao-campanha img {
+    display: block;
+    width: 100%;
+    height: auto;
+}/* Realce do balão de diálogo */
+
+.composicao-servicos .balao-dialogo {
+    position: relative;
+    border: 1px solid #a5b69a;
+    box-shadow: 0 3px 8px rgba(79, 103, 69, 0.12);
+}
+
+/* Direcionamento do balão para a fotografia */
+
+@media (min-width: 901px) {
+
+    .composicao-servicos .balao-dialogo::after {
+        content: "";
+        position: absolute;
+        width: 16px;
+        height: 16px;
+        left: -9px;
+        right: auto;
+        top: 50%;
+        bottom: auto;
+        background: #dbe4d4;
+        border: none;
+        border-left: 1px solid #a5b69a;
+        border-bottom: 1px solid #a5b69a;
+        transform: translateY(-50%) rotate(45deg);
+    }
+
+}/* Contorno da foto de apresentação */
+.apresentacao-principal .foto-principal {
+    border: 1px solid #a8b99c;
+    box-sizing: border-box;
+    box-shadow: 0 3px 8px rgba(80, 105, 70, 0.12);
+}
+/* Condições da campanha de lançamento */
+.condicoes-campanha {
+    text-align: center;
+    font-size: 14px;
+    font-weight: 600;
+    color: #506747;
+    margin: 8px 0 30px;
+    line-height: 1.5;
+}
+
+.campanha-destaque .cartao-campanha {
+    margin-bottom: 0;
+}/* Ajuste das condições da campanha */
+
+.campanha-destaque .cartao-campanha {
+    margin-bottom: 0;
+}
+
+.campanha-destaque .condicoes-campanha {
+    margin: 12px 0 0;
+    padding: 0;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 600;
+    color: #506747;
+    line-height: 1.5;
+}
+
+.campanha-destaque {
+    margin-bottom: 52px;
+}/* Direcionamento do balão na versão mobile */
+
+@media (max-width: 900px) {
+
+    .composicao-servicos .balao-dialogo::after {
+        content: "";
+        position: absolute;
+        width: 16px;
+        height: 16px;
+        top: -9px;
+        bottom: auto;
+        left: 50%;
+        right: auto;
+        background: #dbe4d4;
+        border: none;
+        border-top: 1px solid #a5b69a;
+        border-left: 1px solid #a5b69a;
+        transform: translateX(-50%) rotate(45deg);
+    }
+
+}.cartao-campanha picture {
+    display: block;
+    width: 100%;
+}
+
+.cartao-campanha picture img {
+    display: block;
+    width: 100%;
+    height: auto;
+}/* Refinamento da apresentação mobile */
+
+@media (max-width: 900px) {
+
+    /* Validade da campanha */
+    .campanha-destaque .condicoes-campanha {
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: -0.2px;
+        line-height: 1.4;
+        margin-top: 8px;
+    }
+
+    /* Cabeçalho */
+    header {
+        padding: 28px 16px;
+    }
+
+    header h1 {
+        margin-bottom: 4px;
+        line-height: 1.2;
+    }
+
+    header p {
+        margin-top: 12px;
+        margin-bottom: 0;
+        line-height: 1.5;
+    }
+
+    /* Fotografia de apresentação */
+    .apresentacao-principal .foto-principal {
+        width: 170px;
+        max-width: 100%;
+        height: auto;
+    }
+
+}/* Organização do diálogo na versão mobile */
+
+@media (max-width: 900px) {
+
+    .composicao-servicos {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+    }
+
+    .composicao-servicos .cartoes {
+        display: contents;
+    }
+
+    .composicao-servicos .balao-dialogo {
+        order: -2;
+        width: 100%;
+        margin: 0;
+        position: relative;
+    }
+
+    .composicao-servicos .apresentacao-principal {
+        order: -1;
+        margin: 0;
+    }
+
+    .composicao-servicos .balao-dialogo::after {
+        top: auto;
+        bottom: -8px;
+        left: 50%;
+        right: auto;
+        transform: translateX(-50%) rotate(45deg);
+        background: #dbe4d4;
+        border: none;
+        border-right: 1px solid #a5b69a;
+        border-bottom: 1px solid #a5b69a;
+    }
+
+    .composicao-servicos .cartao {
+        width: 100%;
+    }
+
+}/* Equilíbrio do espaçamento mobile */
+
+@media (max-width: 900px) {
+
+    .campanha-destaque {
+        margin-top: 24px;
+        margin-bottom: 24px;
+    }
+
+    .campanha-destaque .condicoes-campanha {
+        margin-bottom: 0;
+    }
+
+    .composicao-servicos {
+        margin-top: 0;
+    }
+
+}/* Integração visual da identidade profissional */
+
+.divisor-patinha {
+    display: none;
+}
+
+@media (max-width: 900px) {
+
+    header {
+        padding: 28px 16px;
+        text-align: center;
+    }
+
+    header .identidade {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 4px;
+    }
+
+    header .identidade h1 {
+        margin: 0;
+        font-size: 34px;
+        line-height: 1.2;
+    }
+
+    header .identidade p {
+        margin: 0;
+        font-size: 17px;
+        font-weight: 400;
+        letter-spacing: 0.3px;
+    }
+
+    header .separador {
+        display: none;
+    }
+
+    .divisor-patinha {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        width: 65%;
+        margin: 14px auto;
+        color: #f3eddf;
+    }
+
+    .divisor-patinha::before,
+    .divisor-patinha::after {
+        content: "";
+        flex: 1;
+        height: 1px;
+        background: rgba(243, 237, 223, 0.5);
+    }
+
+    header .frase-proposito {
+        margin: 0 auto;
+        max-width: 330px;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 1.5;
+    }
+
+}/* Identidade visual do cabeçalho desktop */
+
+@media (min-width: 901px) {
+
+    header {
+        padding: 32px 20px;
+        text-align: center;
+    }
+
+    header .identidade {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 4px;
+    }
+
+    header .identidade h1 {
+        margin: 0;
+        font-size: 46px;
+        line-height: 1.2;
+    }
+
+    header .identidade p {
+        margin: 0;
+        font-size: 22px;
+        font-weight: 400;
+        letter-spacing: 0.3px;
+    }
+
+    header .separador {
+        display: none;
+    }
+
+    .divisor-patinha {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 14px;
+        width: 320px;
+        margin: 14px auto;
+        color: #f3eddf;
+    }
+
+    .divisor-patinha::before,
+    .divisor-patinha::after {
+        content: "";
+        flex: 1;
+        height: 1px;
+        background: rgba(243, 237, 223, 0.5);
+    }
+
+    header .frase-proposito {
+        margin: 0 auto;
+        max-width: 800px;
+        font-size: 20px;
+        font-weight: 400;
+        line-height: 1.5;
+    }
+
+}/* Centralização do texto da seção Cuidar como propósito */
+
+.proposito .texto-proposito p {
+    text-align: center;
 }
